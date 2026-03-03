@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Magic Paint | All-in-One Free Kids Drawing & Art Studio</title>
+    <meta name="description" content="Free online drawing tool for kids. Draw, paint, undo, redo, and download your digital masterpiece easily on Magic Paint!">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <div class="nav-container">
+            <div class="logo-area">
+                <a href="index.html" style="text-decoration: none; color: inherit;">
+                    <h2>🎨 Magic Paint</h2>
+                </a>
+            </div>
+            <nav>
+                <a href="index.html">Draw</a>
+                <a href="guide.html">Guide</a>
+                <a href="about.html">About Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-section active">
+        
+        <div class="workspace-container">
+            <div class="app-header">
+                <h1>Little Artist Studio</h1>
+                <p>Draw your imagination and download your masterpiece!</p>
+            </div>
+            
+            <div class="canvas-wrapper">
+                <canvas id="paintCanvas"></canvas>
+            </div>
+            
+            <div class="drawing-tools">
+                <div class="colors">
+                    <div class="color-btn active" style="background: #000000;" data-color="#000000"></div>
+                    <div class="color-btn" style="background: #ff0000;" data-color="#ff0000"></div>
+                    <div class="color-btn" style="background: #00e600;" data-color="#00e600"></div>
+                    <div class="color-btn" style="background: #0066ff;" data-color="#0066ff"></div>
+                    <div class="color-btn" style="background: #ffff00;" data-color="#ffff00"></div>
+                    <div class="color-btn" style="background: #ff00ff;" data-color="#ff00ff"></div>
+                    <div class="color-btn eraser" style="background: #ffffff; border: 2px dashed #ccc;" data-color="#ffffff" title="Eraser">🧹</div>
+                </div>
+                <div class="brush-size">
+                    <span>Size:</span>
+                    <input type="range" id="brushSize" min="2" max="30" value="6">
+                </div>
+            </div>
+
+            <div class="action-controls">
+                <div class="small-boxes">
+                    <button id="undoBtn" class="box-btn" title="Undo">↩️</button>
+                    <button id="redoBtn" class="box-btn" title="Redo">↪️</button>
+                    <button id="clearBtn" class="box-btn" title="Clear All">🗑️</button>
+                </div>
+                <button id="downloadBtn" class="blue-box-btn">💾 Download Image</button>
+            </div>
+        </div>
+
+        <div class="seo-faq-container" style="max-width: 900px; margin: 50px auto; padding: 20px; background: #fff; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); text-align: left; line-height: 1.8; color: #444;">
+            
+            <h2 style="color: #333; margin-bottom: 15px; font-size: 2rem;">Welcome to Magic Paint: The Ultimate Free Digital Drawing Tool for Kids</h2>
+            <p>Welcome to <strong>Magic Paint</strong> (hosted securely at magicpaint.nexussolver.in), your child's new favorite digital art studio. In today's fast-paced digital world, fostering creativity in young minds is more important than ever. Magic Paint provides a seamless, intuitive, and 100% free online drawing platform designed specifically for kids, toddlers, and aspiring young artists. Whether they want to doodle, sketch, or paint a vibrant masterpiece, our tool offers a safe and engaging environment to bring their imagination to life.</p>
+            
+            <h3 style="color: #0066ff; margin-top: 25px;">Why Choose Digital Art for Your Child's Development?</h3>
+            <p>Art is a fundamental pillar of early childhood education. It enhances fine motor skills, improves hand-eye coordination, and allows children to express emotions that they might not yet have the vocabulary to describe. Digital drawing, in particular, offers unique benefits. It is mess-free, infinitely reusable, and incredibly accessible. With Magic Paint, parents do not have to worry about spilled paint, broken crayons, or ruined clothes. Your child can experiment with a full spectrum of colors and brush sizes instantly. Furthermore, the ability to effortlessly undo a mistake teaches children that errors are simply a part of the learning process, encouraging them to take creative risks without fear of ruining their artwork.</p>
+
+            <h3 style="color: #0066ff; margin-top: 25px;">Key Features of the Magic Paint Studio</h3>
+            <p>We have engineered Magic Paint to be as user-friendly and feature-rich as possible, ensuring a frictionless experience on both desktop and mobile devices. Here is what makes our platform stand out:</p>
+            <ul style="margin-left: 20px; margin-bottom: 20px;">
+                <li><strong>Responsive Perfect Square Canvas:</strong> Our canvas adapts automatically to your screen size. Whether you are using a large PC monitor, a tablet, or a smartphone, the drawing area remains perfectly proportioned and responsive to both mouse clicks and touch interactions.</li>
+                <li><strong>Vibrant Color Palette & Eraser:</strong> We provide a curated selection of bright, high-contrast colors that appeal to children, alongside a reliable eraser tool to clean up stray lines.</li>
+                <li><strong>Dynamic Brush Sizing:</strong> With a simple slider, kids can switch between fine lines for detailed sketches and thick strokes for bold coloring.</li>
+                <li><strong>Advanced Undo & Redo System:</strong> Made a mistake? No problem! Our built-in memory stack allows users to step backward and forward through their drawing history, exactly like professional graphic design software.</li>
+                <li><strong>Instant Masterpiece Download:</strong> With one click of the prominent blue 'Download Image' button, your child's artwork is saved directly to your device as a high-quality PNG file with a clean white background—perfect for printing, sharing with grandparents, or setting as a wallpaper.</li>
+            </ul>
+
+            <h3 style="color: #0066ff; margin-top: 25px;">A Safe, Ad-Friendly, and Privacy-Focused Platform</h3>
+            <p>As developers at Universal Labs Studio, we prioritize your family's digital safety. Magic Paint operates entirely within your web browser. This means there is no software to install, no accounts to create, and no personal data collected during the drawing process. The code runs locally on your device, ensuring lightning-fast performance without compromising your privacy. This secure, text-rich environment is also optimized for search engines, helping more parents find this valuable free resource while maintaining compliance with top-tier advertising standards.</p>
+
+            <h2 style="color: #333; margin-top: 40px; margin-bottom: 15px; font-size: 1.8rem;">Frequently Asked Questions (FAQs)</h2>
+            
+            <div class="faq-item" style="margin-bottom: 20px;">
+                <h4 style="color: #222; margin-bottom: 5px;">1. Is Magic Paint completely free to use?</h4>
+                <p>Yes! Magic Paint is a 100% free web-based application. There are no hidden fees, no premium subscriptions, and no watermarks on your downloaded images. You can draw and download as many pictures as you like.</p>
+            </div>
+            <div class="faq-item" style="margin-bottom: 20px;">
+                <h4 style="color: #222; margin-bottom: 5px;">2. Do I need to create an account to save my drawings?</h4>
+                <p>No account is required. We believe in instant access to creativity. You simply open the website, start drawing, and use the 'Download Image' button to save your art directly to your computer or mobile device.</p>
+            </div>
+            <div class="faq-item" style="margin-bottom: 20px;">
+                <h4 style="color: #222; margin-bottom: 5px;">3. Does Magic Paint work on mobile phones and tablets?</h4>
+                <p>Absolutely. The application is highly optimized for mobile devices. It supports touch inputs flawlessly, preventing accidental page scrolling while your child uses their finger or a stylus to draw on the screen.</p>
+            </div>
+            <div class="faq-item" style="margin-bottom: 20px;">
+                <h4 style="color: #222; margin-bottom: 5px;">4. How does the Undo and Redo feature work?</h4>
+                <p>Our platform records each stroke you make. If you draw a line you do not like, simply click the 'Undo' button (the left arrow) to remove it. If you change your mind, the 'Redo' button (the right arrow) brings it back.</p>
+            </div>
+            <div class="faq-item" style="margin-bottom: 20px;">
+                <h4 style="color: #222; margin-bottom: 5px;">5. Why does my downloaded image have a white background instead of transparent?</h4>
+                <p>We specifically configured the canvas to generate images with a solid white background. This ensures that when you download the artwork and view it on a mobile gallery (which often has a dark mode), the colors remain bright and the drawing looks exactly like it did on the screen.</p>
+            </div>
+            <div class="faq-item" style="margin-bottom: 20px;">
+                <h4 style="color: #222; margin-bottom: 5px;">6. Who developed Magic Paint?</h4>
+                <p>Magic Paint is proudly developed and maintained by Universal Labs Studio. We are dedicated to building fun, educational, and secure digital tools for the modern web. For support, you can reach out to us at universallabs.studio@gmail.com.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer style="background: #2b2b2b; color: #fff; padding: 30px 20px; margin-top: auto; text-align: center;">
+        <div class="footer-content" style="max-width: 1200px; margin: 0 auto;">
+            <p style="margin-bottom: 15px; font-weight: bold; font-size: 1.1rem;">&copy; 2026 Universal Labs Studio | magicpaint.nexussolver.in</p>
+            
+            <div class="footer-links" style="display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; margin-top: 15px;">
+                <a href="index.html" style="color: #c1d3fe; text-decoration: none; transition: 0.2s;">Home</a>
+                <a href="guide.html" style="color: #c1d3fe; text-decoration: none; transition: 0.2s;">How to Use (Guide)</a>
+                <a href="about.html" style="color: #c1d3fe; text-decoration: none; transition: 0.2s;">About Us</a>
+                <a href="contact.html" style="color: #c1d3fe; text-decoration: none; transition: 0.2s;">Contact Us</a>
+                <a href="privacy.html" style="color: #c1d3fe; text-decoration: none; transition: 0.2s;">Privacy Policy</a>
+                <a href="terms.html" style="color: #c1d3fe; text-decoration: none; transition: 0.2s;">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
